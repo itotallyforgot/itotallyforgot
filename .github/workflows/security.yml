@@ -29,4 +29,4 @@ jobs:
       contents: read
       pull-requests: read
       security-events: write
-    uses: itotallyforgot/.github/.github/workflows/security-baseline.yml@ceb79fc822f467a2552703e3969537d9f033d40e
+    uses: itotallyforgot/.github/.github/workflows/security-baseline.yml@68e7dcf3c8c3a4fdd700bc52cad5d7b145ab40da
